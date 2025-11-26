@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SD Karya Toboali</title>
+
+<style>
+/* GENERAL */
+body{font-family:Arial, sans-serif;margin:0;background:#ffffff;line-height:1.6;}
+h2{color:#0046ff;margin-top:40px;}
+
+/* HEADER */
+header{
+    background:url('header.jpg') center/cover no-repeat;
+    height:350px;display:flex;flex-direction:column;
+    justify-content:center;align-items:center;
+    color:white;text-shadow:3px 3px 6px black;
+}
+header h1{font-size:52px;margin:0;font-weight:900;letter-spacing:1px;}
+header h3{font-size:24px;margin-top:8px;font-style:italic;}
+
+/* TEKS BERJALAN */
+.marquee{
+    background:#005eff;color:white;padding:10px;
+    font-size:20px;white-space:nowrap;overflow:hidden;
+}
+.marquee span{display:inline-block;animation:scroll 18s linear infinite;}
+@keyframes scroll{from{transform:translateX(100%);}to{transform:translateX(-100%);}}
+
+/* CONTAINER */
+.container{width:90%;margin:auto;padding:20px;}
+
+/* SLIDESHOW */
+.slideshow{width:100%;max-width:800px;display:none;margin:30px auto;border-radius:12px;}
+
+/* GALERI FOTO */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:12px;margin-top:30px;
+}
+.gallery img{
+    width:100%;height:170px;object-fit:cover;border-radius:10px;
+    transition:.3s;
+}
+.gallery img:hover{transform:scale(1.05);}
+
+/* PROFIL GURU */
+.guru-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;margin-top:30px;
+}
+.guru{
+    background:#f6f9ff;padding:15px;border-radius:12px;text-align:center;
+    border:2px solid #d5e4ff;transition:.3s;
+}
+.guru:hover{transform:scale(1.05);}
+.guru img{
+    width:100%;height:230px;object-fit:cover;border-radius:10px;margin-bottom:10px;
+}
+
+/* SPMB */
+.spmb-box{text-align:center;background:#f5faff;padding:25px;border-radius:15px;margin-top:40px;}
+.spmb-box img{width:350px;border-radius:10px;margin-bottom:10px;}
+.btn{
+    background:#0046ff;color:white;padding:12px 25px;border-radius:8px;
+    display:inline-block;text-decoration:none;font-size:18px;
+}
+.btn:hover{background:#002bb3;}
+
+/* FOOTER */
+footer{
+    background:#0028b8;color:white;margin-top:40px;padding:25px;text-align:center;
+}
+footer iframe{width:100%;height:250px;border-radius:10px;margin-top:10px;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>SD Karya Toboali</h1>
+    <h3>"Mencerdaskan dengan Hati"</h3>
+</header>
+
+<div class="marquee"><span>📢 PPDB SD KARYA TOBOALI TELAH DIBUKA — DAFTAR SEKARANG!!! 📢</span></div>
+<div class="container">
+
+<!-- SEJARAH -->
+<h2>Sejarah Singkat</h2>
+<p>SD Karya berada di kecamatan Toboali... (isi lengkap sudah tertanam seperti versi sebelumnya)</p>
+
+<!-- SLIDESHOW -->
+<img src="foto1.png" class="slideshow">
+<img src="foto2.png" class="slideshow">
+<img src="foto3.png" class="slideshow">
+<img src="foto4.png" class="slideshow">
+
+<!-- GALERI ESKUL -->
+<h2>Galeri Ekstrakurikuler</h2>
+<div class="gallery">
+    <img src="eskul1.png">
+    <img src="eskul2.png">
+    <img src="eskul3.png">
+    <img src="eskul4.png">
+</div>
+
+<!-- PROFIL GURU -->
+<h2>Profil Guru & Tenaga Didik</h2>
+<div class="guru-box">
+    <div class="guru"><img src="guru1.png"><b>Nama Guru 1</b><br>Guru Kelas / Mapel</div>
+    <div class="guru"><img src="guru2.png"><b>Nama Guru 2</b><br>Guru Kelas / Mapel</div>
+    <div class="guru"><img src="guru3.png"><b>Nama Guru 3</b><br>Guru Kelas / Mapel</div>
+    <div class="guru"><img src="guru4.png"><b>Nama Guru 4</b><br>Guru Kelas / Mapel</div>
+</div>
+
+<!-- PROMOSI SPMB -->
+<div class="spmb-box">
+    <h2>Penerimaan Siswa Baru (SPMB)</h2>
+    <img src="spmb.png">
+    <br>
+    <a class="btn" href="#">📩 Klik untuk Daftar</a>
+</div>
+</div>
+<section id="spmb" style="background:#ffd400;padding:30px;text-align:center;border-radius:8px;margin:40px 0;">
+
+    <h2 style="color:#0034a8;font-size:28px;margin-bottom:10px;">📢 SISTEM PENERIMAAN MURID BARU (SPMB)</h2>
+    <h3 style="margin-top:0;color:#0034a8;">SD KARYA TOBOALI – Tahun Ajaran 2026-2027</h3>
+
+    <!-- FOTO PROMOSI SPMB -->
+    <div style="margin:25px auto;max-width:800px;">
+        <img src="FOTO/spmb.png" style="width:100%;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.4);">
+    </div>
+
+    <p style="font-size:18px;color:#000;margin:20px auto;max-width:850px;line-height:1.6;">
+        Ayo bergabung bersama kami! SD Karya Toboali membuka pendaftaran peserta didik baru untuk Tahun Ajaran terbaru.
+        Kami siap mendampingi putra-putri Anda menjadi pribadi yang berprestasi, terampil, dan berkarakter.
+        Dengan lingkungan belajar yang nyaman dan berlandaskan nilai Katolik, siswa dibimbing untuk
+        mencapai masa depan yang lebih baik. <br>
+        <b>"Buka Pikiran • Sentuh Hati • Bentuk Masa Depan"</b>
+    </p>
+
+    <div style="margin-top:25px;">
+        <a href="#" style="
+            background:#0034a8;color:white;padding:14px 28px;
+            font-size:18px;text-decoration:none;border-radius:6px;
+            font-weight:bold;box-shadow:0 3px 6px rgba(0,0,0,0.3);
+        ">DAFTAR SEKARANG</a>
+    </div>
+
+    <p style="margin-top:20px;font-size:16px;color:#0034a8;font-weight:bold;">
+        📞 Info PPDB: 085772112838 <br>
+        📍 Lokasi: Jl. Jendral Sudirman No 24, Toboali
+    </p>
+
+<footer>
+    <h3>SD Karya Toboali</h3>
+    Jalan Jendral Sudirman No.24 — Toboali — Bangka Selatan<br>
+    📱 WA: 085772112838
+    <br><br>
+    <b>Lokasi Sekolah :</b>
+    <iframe src="https://www.google.com/maps/embed?pb=YOUR-LOCATION-HERE"></iframe>
+</footer>
+
+<script>
+let slideIndex=0;slide();
+function slide(){let x=document.getElementsByClassName("slideshow");
+for(let i=0;i<x.length;i++){x[i].style.display="none";}
+slideIndex++;if(slideIndex>x.length){slideIndex=1;}
+x[slideIndex-1].style.display="block";
+setTimeout(slide,2500);}
+</script>
+
+</body>
+</html>
